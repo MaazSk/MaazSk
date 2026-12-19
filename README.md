@@ -75,5 +75,5 @@ I build reliable, production-grade firmware for IoT, automotive and industrial p
 
 Always happy to talk about Zephyr, Nordic, STM32 and embedded architecture.
 
-- 💼 **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- 📧 **Email:** your.email@example.com
+- 💼 **LinkedIn:** [linkedin.com/in/maaz-shaikh](https://www.linkedin.com/in/maaz-shaikh-475a818b/)
+- 📧 **Email:** maazshaikh05@gmail.com
